@@ -1,0 +1,10 @@
+{
+  "name": "Baseplate Runner",
+  "short_name": "Runner",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0f1620",
+  "theme_color": "#0f1620",
+  "icons": []
+}
